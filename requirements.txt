@@ -13,6 +13,7 @@ scipy==1.13.1
 # Explorer backend
 Flask==3.1.3
 Jinja2==3.1.6
+MarkupSafe==3.0.4
 werkzeug==3.1.8
 click==8.1.8
 blinker==1.9.0
